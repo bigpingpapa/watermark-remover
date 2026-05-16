@@ -1,2 +1,10 @@
-tensorflow==1.15.5
-opencv-python==4.9.0.80
+customtkinter>=5.2.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+tkinterdnd2>=0.3.0
+# LaMa AI inpainting (install with --no-deps on Python 3.13+):
+#   pip install torch
+#   pip install simple-lama-inpainting --no-deps
+torch>=2.0.0
+simple-lama-inpainting>=0.1.1
